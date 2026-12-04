@@ -9,7 +9,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a23?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Status](https://img.shields.io/badge/Status-Active-00F5FF?style=for-the-badge&labelColor=0a0a23)
 
-### [🚀 LIVE DEMO](https://github.com/sksameera321/To-do-list-project.git)
+### [🚀 LIVE DEMO](https://sksameera321.github.io/To-do-list-project/)
 
 </div>
 
